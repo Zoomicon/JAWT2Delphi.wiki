@@ -1,4 +1,3 @@
-# JAWT2Delphi
 JAWT2Delphi is a port of the JAWT (Java AWT Native Interface) of JDK1.3RC1 from C to Object Pascal / Delphi
 
 Makes use of *jni.h* from *JNIWrapper* of jrevusky @ bigfoot.com (Crystalline Solutions) 
